@@ -1,7 +1,7 @@
 # Soulbound Forge
 
 A fan-made character creator for **Warhammer Age of Sigmar: Soulbound** (Cubicle 7).
-<img src="https://storage.ko-fi.com/cdn/useruploads/e3aa5b3d-d477-4fdc-9a20-43eaa6ae71e1_png_c2b22b28-a2ee-4336-9394-f5489ca4e07fcover.png?v=13cf4a42-57e5-4c84-b5d1-b7cd374eb154"></img>
+<img src="https://storage.ko-fi.com/cdn/useruploads/c0f9e928-8acb-4cf0-8d44-fd95c6ecf537_png_c2b22b28-a2ee-4336-9394-f5489ca4e07fcover.png?v=4947d1e6-19c1-4b36-99ec-96c8424db734"></img>
 Build a character step by step: Species and Faction, archetype, attributes, skills, talents,
 spells, equipment and finish on a printable character sheet.
 Every talent, spell and miracle entry shows a **sourcebook and page number**, so the tool
